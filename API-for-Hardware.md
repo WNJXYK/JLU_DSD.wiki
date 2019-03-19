@@ -7,8 +7,8 @@
 > ##### Example Parameters:
 > ```json
 > {
->    	"token" : "2e32e3r8",
->    	"uid" : "qw8jeewq" 
+>     "token" : "2e32e3r8",
+>     "uid" : "qw8jeewq" 
 > }
 > ```
 > token : Register Token from Server
@@ -18,10 +18,10 @@
 >##### Example Response:
 >
 >```json
->{
->	"status" : 0,
->	"message" : "OK"
->}
+> {
+>     "status" : 0,
+>     "message" : "OK"
+> }
 >```
 > status : Error Code When Failed
 >
@@ -38,9 +38,9 @@
 > ##### Example Parameters:
 > ```json
 > {
-> 	"uid" : "qw8jeewq",
->    	"mode" : 0,
->    	"state" : 0
+>     "uid" : "qw8jeewq",
+>     "mode" : 0,
+>     "state" : 0
 > }
 > ```
 > mode : $System_Mode
@@ -50,17 +50,17 @@
 >##### Example Response:
 >
 >```json
->{
->	"status" : 0,
->	"msg" : "OK",
->       "instr" : [
->           ["Sensor"],
->           ["Video", "Video_ID"],
->           ["Image", "Image_ID"],
->           ["ChangeMode", "0"],
->           ["Setting", "JSON"]
->        ] 
->}
+> {
+>     "status" : 0,
+>     "msg" : "OK",
+>     "instr" : [
+>         ["Sensor"],
+>         ["Video", "Video_ID"],
+>         ["Image", "Image_ID"],
+>         ["ChangeMode", "0"],
+>         ["Setting", "JSON"]
+>     ] 
+> }
 >```
 > status : Error Code When Failed
 >
@@ -88,11 +88,11 @@
 >
 > ```json
 > {
-> 	"uid" : "qw8jeewq",
->       "sensors" : [
->           { "SensorA" : "DataA"},
->           { "SensorB" : "DataB"}
->       ]
+>     "uid" : "qw8jeewq",
+>     "sensors" : [
+>         { "SensorA" : "DataA"},
+>         { "SensorB" : "DataB"}
+>     ]
 > }
 > ```
 > uid : $Hardware_UID
@@ -101,8 +101,8 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK"
+>     "status" : 0,
+>     "msg" : "OK"
 > }
 > ```
 > status : Error Code When Failed
@@ -121,8 +121,8 @@
 >
 > ```json
 > {
-> 	"uid" : "qw8jeewq",
->       "status" : 0
+>     "uid" : "qw8jeewq",
+>     "status" : 0
 > }
 > ```
 
@@ -130,12 +130,10 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK"
+>     "status" : 0,
+>     "msg" : "OK"
 > }
 > ```
-
-
 
 ### api/hardware/analysis
 
