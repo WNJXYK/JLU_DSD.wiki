@@ -273,8 +273,8 @@
 > {
 > 	"status" : 0,
 > 	"msg" : "OK",
-> 	"online" : True,
-> 	"state" : True
+> 	"online" : 1,
+> 	"state" : 1
 > }
 > ```
 > status : Error Code When Failed
