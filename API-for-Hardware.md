@@ -7,8 +7,8 @@
 > ##### Example Parameters:
 > ```json
 > {
->    	"token" : "2e32e3r8", // Register Token from Server
->    	"uid" : "qw8jeewq" // $Hardware_UID
+>    	"token" : "2e32e3r8",
+>    	"uid" : "qw8jeewq" 
 > }
 > ```
 > token : Register Token from Server
@@ -19,8 +19,8 @@
 >
 >```json
 >{
->	"status" : 0, // Error Code When Failed
->	"message" : "OK" // Reasons When Failed
+>	"status" : 0,
+>	"message" : "OK"
 >}
 >```
 > status : Error Code When Failed
@@ -39,8 +39,8 @@
 > ```json
 > {
 > 	"uid" : "qw8jeewq",
->    	"mode" : 0, // $System_Mode
->    	"state" : 0, // $System_State
+>    	"mode" : 0,
+>    	"state" : 0
 > }
 > ```
 > mode : $System_Mode
@@ -54,11 +54,11 @@
 >	"status" : 0,
 >	"msg" : "OK",
 >       "instr" : [
->           ["Sensor"], // Update Sensor Info Immediately
->           ["Video", "Video_ID"], // Upload Video
->           ["Image", "Image_ID"], // Upload Image 
->           ["ChangeMode", "0"], // Change System Mode
->           ["Setting", "JSON"] // Change Setting 
+>           ["Sensor"],
+>           ["Video", "Video_ID"],
+>           ["Image", "Image_ID"],
+>           ["ChangeMode", "0"],
+>           ["Setting", "JSON"]
 >        ] 
 >}
 >```
@@ -101,8 +101,8 @@
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK" // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK"
 > }
 > ```
 > status : Error Code When Failed
@@ -111,7 +111,7 @@
 
 
 
-#### api/hardware/setting
+### api/hardware/setting
 
 **Request Type** : GET
 
@@ -121,8 +121,8 @@
 >
 > ```json
 > {
-> 	uid : "qw8jeewq", // $Hardware_UID
->       status : 0 // Error Code When Failed
+> 	"uid" : "qw8jeewq",
+>       "status" : 0
 > }
 > ```
 
@@ -130,25 +130,24 @@
 >
 > ```json
 > {
-> 	status : 0, // Error Code When Failed
-> 	msg : "OK" // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK"
 > }
 > ```
 
 
 
-#### api/hardware/analysis
+### api/hardware/analysis
 
 Not Available
 
 
 
-#### api/hardware/video
+### api/hardware/video
 
 Not Available
 
 
-
-#### api/hardware/image
+### api/hardware/image
 
 Not Available
