@@ -53,6 +53,10 @@
 > 	"token" : "********" // $User_Token
 > }
 > ```
+> status : Error Code When Failed
+> msg :  Reasons When Failed
+> uid :  $User_UID
+> token :  $User_Token
 
 
 
