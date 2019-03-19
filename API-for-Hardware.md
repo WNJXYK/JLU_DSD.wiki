@@ -1,4 +1,4 @@
-#### /api/hardware/register
+### /api/hardware/register
 
 **Request Type** : GET
 
@@ -11,6 +11,9 @@
 >    	"uid" : "qw8jeewq" // $Hardware_UID
 > }
 > ```
+> token : Register Token from Server
+>
+> uid : $Hardware_UID
 
 >##### Example Response:
 >
@@ -20,10 +23,13 @@
 >	"message" : "OK" // Reasons When Failed
 >}
 >```
+> status : Error Code When Failed
+>
+> message : Reasons When Failed
 
 
 
-#### /api/hardware/alive
+### /api/hardware/alive
 
 **Request Type** : GET
 
@@ -32,32 +38,47 @@
 > ##### Example Parameters:
 > ```json
 > {
-> 	uid : "qw8jeewq",
->    	mode : 0, // $System_Mode
->    	state : 0, // $System_State
+> 	"uid" : "qw8jeewq",
+>    	"mode" : 0, // $System_Mode
+>    	"state" : 0, // $System_State
 > }
 > ```
+> mode : $System_Mode
+>
+> state : $System_State
 
 >##### Example Response:
 >
 >```json
 >{
->	status : 0, // Error Code When Failed
->	msg : "OK", // Reasons When Failed
->        instr : [
+>	"status" : 0,
+>	"msg" : "OK",
+>       "instr" : [
 >           ["Sensor"], // Update Sensor Info Immediately
 >           ["Video", "Video_ID"], // Upload Video
 >           ["Image", "Image_ID"], // Upload Image 
 >           ["ChangeMode", "0"], // Change System Mode
 >           ["Setting", "JSON"] // Change Setting 
->           ....
 >        ] 
 >}
 >```
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
+>
+> ["Sensor"] : Update Sensor Info Immediately
+>
+> ["Video", "Video_ID"] : Upload Video
+>
+> ["Image", "Image_ID"] : Upload Image 
+>
+> ["ChangeMode", "0"] : Change System Mode
+>
+> ["Setting", "JSON"] : Change Setting 
 
 
 
-#### /api/hardware/sensor
+### /api/hardware/sensor
 
 **Request Type** : GET
 
@@ -67,22 +88,26 @@
 >
 > ```json
 > {
-> 	uid : "qw8jeewq", // $Hardware_UID
->     sensors : [
->         "SensorA" : "DataA",
->         .....
->     ]
+> 	"uid" : "qw8jeewq",
+>       "sensors" : [
+>           { "SensorA" : "DataA"},
+>           { "SensorB" : "DataB"}
+>       ]
 > }
 > ```
+> uid : $Hardware_UID
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	status : 0, // Error Code When Failed
-> 	msg : "OK", // Reasons When Failed
+> 	"status" : 0, // Error Code When Failed
+> 	"msg" : "OK" // Reasons When Failed
 > }
 > ```
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
 
 
 
@@ -97,7 +122,7 @@
 > ```json
 > {
 > 	uid : "qw8jeewq", // $Hardware_UID
->     status : 0 // Error Code When Failed
+>       status : 0 // Error Code When Failed
 > }
 > ```
 
@@ -106,7 +131,7 @@
 > ```json
 > {
 > 	status : 0, // Error Code When Failed
-> 	msg : "OK", // Reasons When Failed
+> 	msg : "OK" // Reasons When Failed
 > }
 > ```
 
