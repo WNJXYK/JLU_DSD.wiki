@@ -8,20 +8,23 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", // $User_UID (Administrators)
+> 	"uid" : "e3rq23t4", 
 > 	"username" : "username",
 > 	"password" : "password"
 > }
 > ```
+> uid : $User_UID (Administrators)
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
+> 	"status" : 0, 
+> 	"msg" : "OK"
 > }
 > ```
+> status : Error Code When Failed
+> msg : Reasons When Failed
 
 
 
