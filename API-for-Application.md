@@ -1,4 +1,4 @@
-#### api/application/register
+### api/application/register
 
 **Request Type** : GET
 
@@ -29,7 +29,7 @@
 
 
 
-#### api/application/login
+### api/application/login
 
 **Request Type** : GET
 
@@ -64,7 +64,7 @@
 
 
 
-#### api/application/addHardware
+### api/application/addHardware
 
 **Request Type** : GET
 
@@ -102,7 +102,7 @@
 
 
 
-#### api/application/removeHardware
+### api/application/removeHardware
 
 **Request Type** : GET
 
@@ -138,7 +138,7 @@
 
 
 
-#### api/application/addSensor
+### api/application/addSensor
 
 **Request Type** : GET
 
@@ -176,7 +176,7 @@
 
 
 
-#### api/application/removeSensor
+### api/application/removeSensor
 
 **Request Type** : GET
 
@@ -213,7 +213,7 @@
 > msg : Reasons When Failed
 
 
-#### api/application/hardwareList
+### api/application/hardwareList
 
 **Request Type** : GET
 
@@ -238,8 +238,8 @@
 > 	"status" : 0,
 > 	"msg" : "OK",
 >       "list" : [
->           "RoomA" : "qw8jeewq",
->           ....
+>           { "RoomA" : "qw8jeewq" },
+>           { }
 >       ]
 > }
 > ```
@@ -248,7 +248,7 @@
 > msg : Reasons When Failed
 
 
-#### api/application/hardware
+### api/application/hardware
 
 **Request Type** : GET
 
@@ -284,7 +284,7 @@
 
 
 
-#### api/application/sensor
+### api/application/sensor
 
 **Request Type** : GET
 
@@ -294,9 +294,9 @@
 >
 > ```json
 > {
->     "uid" : "e3rq23t4", // $User_UID
->     "token" : "********", // $User_Token
->     "hardware" : "qw8jeewq" // $Hardware_UID
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq"
 > }
 > ```
 > uid : $User_UID
@@ -308,11 +308,11 @@
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK",
 >       "sensor" : [
->           "SensorA" : "DataA",
->           "SensorB" : "DataB"
+>           { "SensorA" : "DataA" },
+>           { "SensorB" : "DataB" }
 >       ]
 > }
 > ```
@@ -321,6 +321,6 @@
 
 
 
-#### api/application/analysis
+### api/application/analysis
 
 Not Available
