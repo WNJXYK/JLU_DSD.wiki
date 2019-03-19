@@ -128,8 +128,8 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
+>     "status" : 0,
+>     "msg" : "OK",
 > }
 > ```
 > status : Error Code When Failed
@@ -148,10 +148,10 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4",
-> 	"token" : "********",
-> 	"hardware" : "qw8jeewq",
-> 	"sensor" : "SensorA"
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq",
+>     "sensor" : "SensorA"
 > }
 > ```
 > uid :  $User_UID (Administrators)
@@ -186,10 +186,10 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4",
-> 	"token" : "********",
-> 	"hardware" : "qw8jeewq",
-> 	"sensor" : "SensorA"
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq",
+>     "sensor" : "SensorA"
 > }
 > ```
 > uid : $User_UID (Administrators)
@@ -204,8 +204,8 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
+>     "status" : 0,
+>     "msg" : "OK",
 > }
 > ```
 > status : Error Code When Failed
@@ -223,8 +223,8 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4",
-> 	"token" : "********",
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
 > }
 > ```
 > uid :  $User_UID
@@ -235,12 +235,12 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
-> 	"list" : [
->           { "RoomA" : "qw8jeewq" },
->           { }
-> 	]
+>     "status" : 0,
+>     "msg" : "OK",
+>     "list" : [
+>         { "RoomA" : "qw8jeewq" },
+>         { }
+>     ]
 > }
 > ```
 > status : Error Code When Failed
@@ -271,10 +271,10 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
-> 	"online" : 1,
-> 	"state" : 1
+>     "status" : 0,
+>     "msg" : "OK",
+>     "online" : 1,
+>     "state" : 1
 > }
 > ```
 > status : Error Code When Failed
@@ -308,12 +308,12 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
-> 	"sensor" : [
->           { "SensorA" : "DataA" },
->           { "SensorB" : "DataB" }
-> 	]
+>     "status" : 0,
+>     "msg" : "OK",
+>     "sensor" : [
+>         { "SensorA" : "DataA" },
+>         { "SensorB" : "DataB" }
+>     ]
 > }
 > ```
 > status : Error Code When Failed
