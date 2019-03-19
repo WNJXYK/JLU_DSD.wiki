@@ -8,9 +8,9 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", 
-> 	"username" : "username",
-> 	"password" : "password"
+>     "uid" : "e3rq23t4", 
+>     "username" : "username",
+>     "password" : "password"
 > }
 > ```
 > uid : $User_UID (Administrators)
@@ -19,8 +19,8 @@
 >
 > ```json
 > {
-> 	"status" : 0, 
-> 	"msg" : "OK"
+>     "status" : 0, 
+>     "msg" : "OK"
 > }
 > ```
 > status : Error Code When Failed
@@ -39,8 +39,8 @@
 >
 > ```json
 > {
-> 	"username" : "username",
-> 	"password" : "password"
+>     "username" : "username",
+>     "password" : "password"
 > }
 > ```
 
@@ -48,10 +48,10 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
-> 	"uid" : "qw8jeewq",
-> 	"token" : "********" 
+>     "status" : 0,
+>     "msg" : "OK",
+>     "uid" : "qw8jeewq",
+>     "token" : "********" 
 > }
 > ```
 > status : Error Code When Failed
@@ -74,9 +74,9 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4",
-> 	"nick" : "Room", 
-> 	"token" : "********" 
+>     "uid" : "e3rq23t4",
+>     "nick" : "Room", 
+>     "token" : "********" 
 > }
 > ```
 > uid :  $User_UID (Administrators)
@@ -89,9 +89,9 @@
 >
 > ```json
 > {
-> 	"status" : 0, 
-> 	"msg" : "OK", 
-> 	"token" : "2e32e3r8"
+>     "status" : 0, 
+>     "msg" : "OK", 
+>     "token" : "2e32e3r8"
 > }
 > ```
 > status : Error Code When Failed
@@ -112,9 +112,9 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4",
-> 	"token" : "********",
-> 	"hardware" : "qw8jeewq"
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq"
 > }
 > ```
 > uid : $User_UID (Administrators)
@@ -166,8 +166,8 @@
 >
 > ```json
 > {
-> 	"status" : 0,
-> 	"msg" : "OK",
+>     "status" : 0,
+>     "msg" : "OK",
 > }
 > ```
 > status : Error Code When Failed
@@ -237,10 +237,10 @@
 > {
 > 	"status" : 0,
 > 	"msg" : "OK",
->       "list" : [
+> 	"list" : [
 >           { "RoomA" : "qw8jeewq" },
 >           { }
->       ]
+> 	]
 > }
 > ```
 > status : Error Code When Failed
@@ -310,10 +310,10 @@
 > {
 > 	"status" : 0,
 > 	"msg" : "OK",
->       "sensor" : [
+> 	"sensor" : [
 >           { "SensorA" : "DataA" },
 >           { "SensorB" : "DataB" }
->       ]
+> 	]
 > }
 > ```
 > status : Error Code When Failed
