@@ -24,6 +24,7 @@
 > }
 > ```
 > status : Error Code When Failed
+>
 > msg : Reasons When Failed
 
 
@@ -47,15 +48,18 @@
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
-> 	"uid" : "qw8jeewq", // $User_UID
-> 	"token" : "********" // $User_Token
+> 	"status" : 0,
+> 	"msg" : "OK",
+> 	"uid" : "qw8jeewq",
+> 	"token" : "********" 
 > }
 > ```
 > status : Error Code When Failed
+>
 > msg :  Reasons When Failed
+>
 > uid :  $User_UID
+>
 > token :  $User_Token
 
 
@@ -70,21 +74,31 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", // $User_UID (Administrators)
-> 	"nick" : "Room", // $Hardware_Nick
-> 	"token" : "********" // $User_Token
+> 	"uid" : "e3rq23t4",
+> 	"nick" : "Room", 
+> 	"token" : "********" 
 > }
 > ```
+> uid :  $User_UID (Administrators)
+>
+> nick :  $Hardware_Nick
+>
+> token : $User_Token
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
-> 	"token" : "2e32e3r8" // To Register a Hardware
+> 	"status" : 0, 
+> 	"msg" : "OK", 
+> 	"token" : "2e32e3r8"
 > }
 > ```
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
+>
+> token : To Register a Hardware
 
 
 
@@ -98,20 +112,29 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", // $User_UID (Administrators)
-> 	"token" : "********", // $User_Token
-> 	"hardware" : "qw8jeewq" // $Hardware_UID
+> 	"uid" : "e3rq23t4",
+> 	"token" : "********",
+> 	"hardware" : "qw8jeewq"
 > }
 > ```
+> uid : $User_UID (Administrators)
+>
+> token : $User_Token
+>
+> hardware : $Hardware_UID
+
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK",
 > }
 > ```
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
 
 
 
@@ -125,21 +148,31 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", // $User_UID (Administrators)
-> 	"token" : "********", // $User_Token
-> 	"hardware" : "qw8jeewq", // $Hardware_UID
-> 	"sensor" : "SensorA" // Sensor Name
+> 	"uid" : "e3rq23t4",
+> 	"token" : "********",
+> 	"hardware" : "qw8jeewq",
+> 	"sensor" : "SensorA"
 > }
 > ```
+> uid :  $User_UID (Administrators)
+>
+> token : $User_Token
+>
+> hardware : $Hardware_UID
+>
+> sensor : Sensor Name
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK",
 > }
 > ```
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
 
 
 
@@ -153,22 +186,31 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", // $User_UID (Administrators)
-> 	"token" : "********", // $User_Token
-> 	"hardware" : "qw8jeewq", // $Hardware_UID
-> 	"sensor" : "SensorA" // Sensor Name
+> 	"uid" : "e3rq23t4",
+> 	"token" : "********",
+> 	"hardware" : "qw8jeewq",
+> 	"sensor" : "SensorA"
 > }
 > ```
+> uid : $User_UID (Administrators)
+>
+> token : $User_Token
+>
+> hardware : $Hardware_UID
+>
+> sensor : Sensor Name
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK",
 > }
 > ```
-
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
 
 
 #### api/application/hardwareList
@@ -181,26 +223,29 @@
 >
 > ```json
 > {
-> 	"uid" : "e3rq23t4", // $User_UID
-> 	"token" : "********", // $User_Token
+> 	"uid" : "e3rq23t4",
+> 	"token" : "********",
 > }
 > ```
+> uid :  $User_UID
+>
+> token :  $User_Token
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	"status" : 0, // Error Code When Failed
-> 	"msg" : "OK", // Reasons When Failed
+> 	"status" : 0,
+> 	"msg" : "OK",
 >       "list" : [
->           "RoomA" : "qw8jeewq", // $Hardware_UID : $Hardware_Nick
+>           "RoomA" : "qw8jeewq",
 >           ....
 >       ]
 > }
 > ```
-
-
-
+> status : Error Code When Failed
+>
+> msg : Reasons When Failed
 
 
 #### api/application/hardware
@@ -213,22 +258,29 @@
 >
 > ```json
 > {
->     uid : "e3rq23t4", // $User_UID
->     token : "********", // $User_Token
->     hardware : "qw8jeewq" // $Hardware_UID
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq"
 > }
 > ```
+> uid : $User_UID
+> token : $User_Token
+> hardware : $Hardware_UID
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	status : 0, // Error Code When Failed
-> 	msg : "OK", // Reasons When Failed
-> 	online : True, // Is Online
-> 	state : True // Is On
+> 	"status" : 0,
+> 	"msg" : "OK",
+> 	"online" : True,
+> 	"state" : True
 > }
 > ```
+> status : Error Code When Failed
+> msg : Reasons When Failed
+> online : Is Online
+> state : Is On
 
 
 
@@ -242,24 +294,30 @@
 >
 > ```json
 > {
->     uid : "e3rq23t4", // $User_UID
->     token : "********", // $User_Token
->     hardware : "qw8jeewq" // $Hardware_UID
+>     "uid" : "e3rq23t4", // $User_UID
+>     "token" : "********", // $User_Token
+>     "hardware" : "qw8jeewq" // $Hardware_UID
 > }
 > ```
+> uid : $User_UID
+> token : $User_Token
+> hardware : $Hardware_UID
+
 
 > ##### Example Response:
 >
 > ```json
 > {
-> 	status : 0, // Error Code When Failed
-> 	msg : "OK", // Reasons When Failed
->     sensor : [
->          "SensorA" : "DataA",
->          "SensorB" : "DataB" // Sensor : Data
->     ]
+> 	"status" : 0, // Error Code When Failed
+> 	"msg" : "OK", // Reasons When Failed
+>       "sensor" : [
+>           "SensorA" : "DataA",
+>           "SensorB" : "DataB"
+>       ]
 > }
 > ```
+> status : Error Code When Failed
+> msg : Reasons When Failed
 
 
 
