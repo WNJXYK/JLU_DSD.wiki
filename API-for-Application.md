@@ -319,7 +319,81 @@
 > status : Error Code When Failed
 > msg : Reasons When Failed
 
+### api/application/mode
 
+**Request Type** : GET
+
+**Function** : Change Mode / Get Mode
+
+> ##### Example Parameters:
+>
+> ```json
+> {
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq",
+>     "mode" : 0
+> }
+> ```
+> uid : $User_UID
+> token : $User_Token
+> hardware : $Hardware_UID
+> mode : $Hardware_Mode (Not Require always, Only For Setting)
+
+
+> ##### Example Response:
+>
+> ```json
+> {
+>     "status" : 0,
+>     "msg" : "OK",
+>     "mode" : 0
+> }
+> ```
+> status : Error Code When Failed
+> msg : Reasons When Failed
+> mode : $Hardware_Mode
+
+### api/application/setting
+
+**Request Type** : GET
+
+**Function** : Change Setting / Get Setting
+
+> ##### Example Parameters:
+>
+> ```json
+> {
+>     "uid" : "e3rq23t4",
+>     "token" : "********",
+>     "hardware" : "qw8jeewq",
+>     "setting" : [
+>         { "light" : 255 },
+>         { "intencity" : 255 }
+>     ]
+> }
+> ```
+> uid : $User_UID
+> token : $User_Token
+> hardware : $Hardware_UID
+> setting : Some Settings
+
+
+> ##### Example Response:
+>
+> ```json
+> {
+>     "status" : 0,
+>     "msg" : "OK",
+>     "setting" : [
+>         { "light" : 255 },
+>         { "intencity" : 255 }
+>     ]
+> }
+> ```
+> status : Error Code When Failed
+> msg : Reasons When Failed
+> setting : Some Settings
 
 ### api/application/analysis
 
