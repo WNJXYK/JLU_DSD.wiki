@@ -2,14 +2,14 @@
 
 ## DB Related
 
-URL: '/api/<type>/<task>'
+URL: `/api/<type>/<task>`
 
 Data: Anything
 
-Function: Redirect to DB's interface
+Function: Redirect to DB's interface `/api/<type>/<task>`
 
 ## Command
-URL: '/api/command'
+URL: `/api/command`
 
 Data: 
 ```
@@ -25,7 +25,7 @@ Function: Send command to Server
 
 ## Query Info
 
-URL: '/api/hardware'
+URL: `/api/hardware`
 
 Data: 
 ```
