@@ -14,10 +14,10 @@ URL: `/api/command`
 Data: 
 ```
 {
-    "sid": "Security ID",
-    "uis": "User ID",
-    "hid": "Hardware ID",
-    "cmd":"Command"
+    "SID": "Security ID",
+    "UID": "User ID",
+    "HID": "Hardware ID",
+    "CMD":"Command"
 }
 ```
 
@@ -30,9 +30,9 @@ URL: `/api/hardware`
 Data: 
 ```
 {
-    "sid": "Security ID",
-    "uis": "User ID",
-    "hid": "Hardware ID"
+    "SID": "Security ID",
+    "UID": "User ID",
+    "HID": "Hardware ID"
 }
 ```
 
