@@ -2,11 +2,11 @@
 
 ## DB Related
 
-URL: `/api/<type>/<task>`
+URL: `/interface/<task>`
 
 Data: Anything
 
-Function: Redirect to DB's interface `/api/<type>/<task>`
+Function: Redirect to DB's interface `/user/<task>`
 
 ## Command
 URL: `/api/command`
