@@ -57,12 +57,12 @@ Function: Query Hardware's Info
             "last": 156789.3
         }
     ],
-    "device": [
+    "device": [{
         "online": 1,
         "type": "Light",
         "data": "True",
         "last": 156789.3
-    ],
+    }],
     "cmd": "Command",
     "authority": 0
 }
@@ -85,11 +85,11 @@ Function: Query Hardware's Info
             "last": 156789.3
         }
     ],
-    "device": [
+    "device": [{
         "online": 1,
         "type": "Light",
         "data": "True",
         "last": 156789.3
-    ]
+    }]
 }
 ```
