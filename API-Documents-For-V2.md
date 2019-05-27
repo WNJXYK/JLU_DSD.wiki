@@ -1,3 +1,5 @@
+You Can Replace All `SERVER_ADDR` with `http://39.106.7.29:443` To Test These API.
+
 1. [Open API](https://github.com/WNJXYK/JLU_DSD/wiki/Open-API-Documents-For-V2)
 
 Get System Statistics
